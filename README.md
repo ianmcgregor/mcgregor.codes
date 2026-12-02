@@ -18,7 +18,14 @@ npm run test:preview
 npm run build
 ```
 
-The checks verify all pages, internal links and media, the original 42 URLs, page metadata, accessible media controls, and exclusions for obsolete and private profile copy. The preview regression test uses an isolated temporary copy to check that template edits survive subsequent content and asset rebuilds. The build writes only public HTML and assets to `dist/`, without network access. The preview serves a real 404 response for missing pages and supports video seeking.
+The checks verify all pages, internal links and media, the original 42 URLs, page metadata, accessible media controls, and content exclusions. The preview regression test uses an isolated temporary copy to check that template edits survive subsequent content and asset rebuilds. The build writes only public HTML and assets to `dist/`, without network access. The preview serves a real 404 response for missing pages and supports video seeking.
+
+## For agents and contributors
+
+- This repository is public. Keep credentials, private documents, and temporary exports out of Git; preserve the existing ignore rules.
+- Edit source files, not generated files in `dist/`.
+- Keep the build self-contained and free of npm dependencies or CMS access unless a change is requested.
+- Run `npm test` for site changes, and `npm run test:preview` when changing the build or preview scripts. Check affected pages in the local preview.
 
 ## Edit
 
@@ -33,13 +40,15 @@ The `sourceYear` values preserve the old CMS metadata; project dates are omitted
 
 ## Hosting
 
-The live `mcgregor.codes` response identified Netlify as its host on November 7, 2026. `netlify.toml` specifies `npm run build` and the `dist` publish directory, plus Node.js 22. The generated files can also be served by Vercel or any static host using the same build command and output directory. Do not configure an SPA fallback: each route has its own HTML file, and missing routes should return `404.html` with a 404 status.
+Production is [mcgregor.codes](https://mcgregor.codes/), hosted on Netlify and connected to this repository through the Netlify GitHub App. **Pushes and merges to `master` deploy and publish automatically.** Use the existing Netlify project and custom domain.
 
-Before publishing, confirm the existing project/account, connected repository and production branch in the hosting dashboard. Preserve the existing domain and audience. A push to the connected production branch may deploy automatically. Old Contentful environment variables are unnecessary for this build and can be removed from the host once the migration is confirmed.
+`netlify.toml` specifies Node.js 22, the `npm run build` command, and the `dist` publish directory. Each route has its own HTML file; do not add an SPA fallback. Missing routes should return `404.html` with a 404 status.
+
+After deploying, confirm the expected commit is published in Netlify and check the live pages. If a build fails while cloning the repository, check the Netlify GitHub App's access to `ianmcgregor/mcgregor.codes` before changing the site code.
 
 ## Archive migration
 
-The previous site was Gatsby 1 with content supplied by Contentful. Its original source remains in Git history at commit `6fe911a`. The old local checkout was left untouched.
+The previous site was Gatsby 1 with content supplied by Contentful. Its original source remains in Git history at commit `6fe911a`.
 
 The migration recovered all 39 published projects, their order, 39 images, four videos, and the original detail URLs. Images were downloaded in 640px/1280px WebP variants. Descriptions were edited for clarity, unsupported award/impact claims were removed, and dead or repurposed project domains were omitted. Several lab entries now link to their existing GitHub repositories. The raw published-content export and temporary link audit remain in the ignored `temp/` directory and are not part of the build.
 
