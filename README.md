@@ -45,15 +45,3 @@ Production is [mcgregor.codes](https://mcgregor.codes/), hosted on Netlify and c
 `netlify.toml` specifies Node.js 22, the `npm run build` command, and the `dist` publish directory. Each route has its own HTML file; do not add an SPA fallback. Missing routes should return `404.html` with a 404 status.
 
 After deploying, confirm the expected commit is published in Netlify and check the live pages. If a build fails while cloning the repository, check the Netlify GitHub App's access to `ianmcgregor/mcgregor.codes` before changing the site code.
-
-## Archive migration
-
-The previous site was Gatsby 1 with content supplied by Contentful. Its original source remains in Git history at commit `6fe911a`.
-
-The migration recovered all 39 published projects, their order, 39 images, four videos, and the original detail URLs. Images were downloaded in 640px/1280px WebP variants. Descriptions were edited for clarity, unsupported award/impact claims were removed, and dead or repurposed project domains were omitted. Several lab entries now link to their existing GitHub repositories. The raw published-content export and temporary link audit remain in the ignored `temp/` directory and are not part of the build.
-
-Teamflow’s description and the link to Ian’s Radix case study are supported by the [public case study](https://www.radix-ui.com/primitives/case-studies/teamflow). Its product image comes from the [official Teamflow homepage](https://www.teamflowhq.com/).
-
-The Pigzbe loop is Ian’s supplied 17.84-second product cut, encoded locally to 1280×720 H.264 at 25 fps (CRF 23, slow preset, yuv420p, fast-start MP4, no audio). The web file is 2.52 MB, down from the 6.61 MB source. Video-processing tools are separate from the site and are not build dependencies.
-
-Teamflow’s 22.75-second loop uses product UI excerpts from the [official homepage’s embedded demo](https://www.teamflowhq.com/) (source video: https://vimeo.com/697552532). Lindy’s 16.9-second loop uses teaching and automation sequences from its [public Watch and Learn launch](https://www.lindy.ai/product/watch-and-learn). Both are local, silent 1280×720 H.264 files with fast-start metadata (1.80 MB and 0.93 MB respectively). Source downloads and edit previews remain in ignored `temp/video-candidates/`.
