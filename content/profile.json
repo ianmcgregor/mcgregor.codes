@@ -1,0 +1,56 @@
+{
+  "name": "Ian McGregor",
+  "headline": "I build software and lead engineering teams.",
+  "introduction": "I’m an engineer and engineering manager. I enjoy solving useful problems, setting a clear direction, and working with a team to see it through.",
+  "role": "Senior Software Engineering Manager",
+  "company": "Lindy",
+  "companyUrl": "https://www.lindy.ai/",
+  "currentWork": "My recent work spans product engineering, reliability, developer tooling, AI systems, and engineering leadership.",
+  "description": "Ian McGregor is an engineer and engineering manager at Lindy, working across product engineering, reliability, developer tooling, and AI systems.",
+  "email": "ian@mcgregor.codes",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ianmcgregor"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/idmcgregor/"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/~ianmcgregor"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Product engineering",
+      "text": "Hands-on work across customer-facing features, billing, integrations, and the systems behind them."
+    },
+    {
+      "title": "Reliability & developer tooling",
+      "text": "Incident response, observability, CI, testing, and code-review workflows that help the team ship and operate software."
+    },
+    {
+      "title": "AI systems",
+      "text": "The practical engineering of AI products, including model and infrastructure costs, latency, and failure handling."
+    },
+    {
+      "title": "Engineering leadership",
+      "text": "Setting priorities, leading projects, hiring, coaching, and helping engineers do good work together."
+    }
+  ],
+  "aboutHeading": "Hi, I'm Ian.",
+  "about": [
+    "I'm a software engineer, currently an engineering manager at Lindy, an AI agent platform.",
+    "I like seeing a product from the customer's side, noticing the rough edges and extra steps, and smoothing them out until it feels great to use.",
+    "That can take me from crafting an interface to working out why something is slow or costs more than it should. Shipping is only the first step. The real test is how it does out in the wild, so I like to follow up and see.",
+    "I try to spend my time where it'll make the most difference. Often that's work that helps other people move faster, like a better shared system, something reusable, or passing on what I've learned.",
+    "Before Lindy, I helped build Teamflow's virtual office. Earlier, I worked with designers and creative teams on games and an interactive tour of Abbey Road Studios."
+  ],
+  "selectedProjects": [
+    "teamflow",
+    "inside_abbey_road",
+    "primo_toys"
+  ]
+}
